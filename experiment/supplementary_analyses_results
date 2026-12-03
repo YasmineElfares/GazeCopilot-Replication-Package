@@ -1,0 +1,3 @@
+Comprehension Accuracy: The Shapiro–Wilk test indicated that comprehension accuracy scores deviated significantly from normality across all condition–version combinations (all p’s < .001).
+Comprehension Time: The Shapiro–Wilk test showed that comprehension time scores were normally distributed for all messy code conditions (p’s > .20), but significantly deviated from normality for all refactored code conditions (p’s < .001).
+Code Cognitive Complexity: The Shapiro–Wilk test indicated that code cognitive complexity scores were not normally distributed across any of the three conditions (p < .001 for all), violating the assumption of normality.

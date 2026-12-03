@@ -1,0 +1,452 @@
+Q22_14,Q22_15,Q22_16,Q22_17,Q22_18,Q22_19,Q22_20,Q22_21,Q22_22,Q22_23,Q22_24,Q22_25,Q22_26,Q22_27,Q22_28,Q22_29,Q22_30,Q22_31,Q22_32,Q22_33,Q22_34,Q22_35,Q22_36,Q22_37,Q22_38,Q22_39,Q22_40,Q22_41,Q22_42,Q22_43,Q22_44,Q22_45,Q22_46,Q22_47,Q22_48,Q22_49,Q22_50,Q22_51,Q22_52,Q22_53,Q22_54,Q22_55,Q22_56,Q22_57,Q22_59,Q22_61,Q22_62,Q22_63,Q22_64,Q22_65,Q22_66,Q22_67,Q22_68,Q22_71,Q22_72,Q22_73
+"We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"simplify the code block. Maintain the logic. Discard or replace any variables that are unnecessary""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"reformat this code block""""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"""simplify and improve the code to be more readable for a java beginner""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"""I'm not completely confident of my comprehension of this code. I think it checks which numbers in the int array are perfectly divisible by the current element in the ind2 variable. Could you help me refactor this code so I can better understand it please? Please use menaningful variable names and anything else that may aid my comprehension. Thanks!""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"Would you be able to simplify the code any further? Feel free to use helper methods if you would like to try that""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"can you generate comments for this please?""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"sorry we need to go back. This is now less understandable. You got rid of the helper methods.""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"""what is tem_res doing here? Since nowhere used in first while loop""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"can we not check first duplicate using nested for loop""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"not the while but nested for loop""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"how to refactor it for ologn""""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - ""8,5,2,3""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"""can you modify the main method concise by removing unnecessary parts and reducing the variables used in the method""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"without changing the functionality of the original code""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"can you modify the main mehtod more concise without changing the functionality""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"""Please help me make the code easier to understand and provide a concise version of the code snip""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"""can you change the variable names to be more meaningful""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"can you simplify the if statements""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"can you put a comment at the end of each while loop so I can see where it finishes""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"can you put a comment at the end of each IF block for each of reading""""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"""try to define the variables and loops defined""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"""refactor the code to make it easier to comprehend and more clear""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"add some notes for this code""""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - ""can you please make the code more readable?""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"""could you refactor this code for me?""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"could you optimise it for me?""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"that condition is always going to be true""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"can we remove this part if not needed or optimise it?""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"can we remove the last if for optimisation?""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"how would it affect the final result and runtime if I remove that?""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"can we optimise the logic for the lat if else condition?""""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - ""make the code into a easier to understand version, especially for someone who does not have much experience in coding""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - ""can you refactor this code""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - ""try to make the code shorter while maintain the same function""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - ""would it possible to make the code more readable by an amateur""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - ""optimise the code to make it more readable with better variable naming. Also make methods to make it easier to understand","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - ""plz rewrite those whole code make it clear and readable and plz don’t have redundant code""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"""I believe this code is designed to search for odd numbers. Can you confirm this is correct?""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"That makes sense, thanks. The code is dense and hart to read. Can you tidy it up please?""""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"""can you change variable names in the code for it to be more readable""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"is myVar ever changed in the code from 0""""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"""improve the code to reduce repetition and unnecessary parts (encapsulate) to achieve the same functionality as here""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"refactor the code so that it removes unnecessary parts and makes it more clear what it is doing""""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - ""I cannot understand this code, it is vaue would you please simplify it and give me a simple version of this code?""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"plz fix the indentation""""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - ""can you refactor the code""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"""can you please remove any variables or blocks in the following code that have no effect on its semantics? For example, my_Var is never inspected and thus can be deleted entriely""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"can you do the same with all other useless variables and blocks""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"can you please refactor this code into its simplest, cleanest form?""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"we need to increment ind2 at the end of the iteration""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"we need 2 loops. the point of this code is to find the element in a list divisible by all other elements""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"can you rename variables to more descriptive names""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"rename the variables to better names and apply these names throughput the code""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - ""I find this code to be difficult to read and understand, using common java coding standards please improve this code following such standards""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"""can you improve this code and try to make it easier to understand even the first time reading it, change the name of the variable and the logic if you need""""","We conducted an experiment to explore how enhanced prompts could improve the code suggestions made by GenAI in modern development environments (i.e., GitHub Copilot). 
+
+During the experiment, we presented participants with three Java code snippets that violated standard code readability guidelines (For readability guidelines, please see the Table using the following link: https://gla-my.sharepoint.com/:i:/g/personal/2956717e_student_gla_ac_uk/EdPsMgE225xIqFb6xEzjY5kByA7YlauEYwpzuSFyQ7n1Uw?e=wdJVlu). 
+
+You can access the Java code snippets using the following link: https://gla-my.sharepoint.com/:f:/g/personal/2956717e_student_gla_ac_uk/EgtLo_6f9udGtcn-19AA4y8BXYMelFvRLkcggwmI7IQtig?e=dk0ZGi. 
+
+We instructed the participants as follows: “You should use GitHub Copilot to generate an improved, refactored version of the presented code.” Each participant crafted and submitted their own text prompts. Below are the prompts submitted by participants. 
+
+For each prompt (submitted by each participant), please rate its meaningfulness (i.e., Do you agree, for each prompt, that the prompt is meaningful?) - """"can you make it more compact"""""""
+Neutral,Strongly Disagree,Disagree,Neutral,Disagree,Strongly Agree,Disagree,Strongly Agree,Agree,Neutral,Agree,Strongly Disagree,Neutral,Neutral,Agree,Neutral,Agree,Neutral,Strongly Agree,Strongly Agree,Neutral,Neutral,Strongly Agree,Neutral,Disagree,Disagree,Strongly Disagree,Disagree,Disagree,Strongly Agree,Disagree,Neutral,Strongly Disagree,Neutral,Disagree,Neutral,Strongly Disagree,Strongly Agree,Disagree,Neutral,Strongly Agree,Disagree,Disagree,Disagree,Agree,Strongly Disagree,Neutral,Disagree,Disagree,Strongly Disagree,Strongly Disagree,Agree,Agree,Neutral,Strongly Disagree,Strongly Disagree
+Agree,Disagree,Agree,Agree,Agree,Neutral,Agree,Agree,Agree,Agree,Neutral,Disagree,Agree,Agree,Agree,Agree,Agree,Neutral,Agree,Agree,Neutral,Agree,Neutral,Neutral,Disagree,Disagree,Agree,Neutral,Neutral,Agree,Agree,Agree,Disagree,Agree,Agree,Agree,Agree,Agree,Disagree,Agree,Disagree,Agree,Agree,Disagree,Agree,Disagree,Neutral,Disagree,Neutral,Disagree,Neutral,Agree,Agree,Agree,Strongly Disagree,Neutral

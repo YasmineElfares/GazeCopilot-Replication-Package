@@ -1,0 +1,77 @@
+# Code, Data, and Results for "GazeCopilot: Evaluating Novel Gaze-informed Prompting for AI-supported Code Comprehension and Readability"
+
+---
+
+## 📁 Project Structure
+
+- `experiment/`  
+  - `data/`: Preprocessed data used in the statistical analyses.
+  - `Figures/`: All figures included in the paper.  
+  - `questionnaire_responses/`: Raw participant responses across the three interaction modes.  
+  - `R_scripts/`: R scripts for statistical analysis and figure generation.
+  - `supplementary_analyses_results/`: Additional statistical analyses test results
+
+- `GazeCopilot/`  
+  - `scripts/`: Scripts implementing the Real-time GazeCopilot pipeline described in Section 3 in the the paper.
+  - `messy_code_snippets/`: Code snippets intentionally modified to include readability issues for the study.  
+  - `raw_data/`: Raw data collected during the user study (experiment). `p` refers to the participant number, `g` to the assigned sequence (as described in the paper). Each participant sub-folder `px`-`gy` (x = 1, 2, ..., 25 and y = 1, ...,6) contains the following folders:
+     - `gaze data/`: Originally contained screen recordings when participants work on messy and refactored versions of each code snippet. We removed the screen recordings to comply with the double-blind review process: screen recordings might contain file path info that might reveal identity of one of the authors.  
+     - `refactored code snippets/`: Refactored code snippets for each interaction mode.
+ 
+Notes: 
+1. In all CSV files and R scripts, the variable **"condition"** refers to the **"interaction mode"** used in the study.
+2. R scripts use the CSV files inside the data folder. To run the R scripts, please update the file paths.
+3. In the R scripts, Condition 1 refers to Standard Copilot, Condition 2 refers to Real_time_GazeCopilot, and Condition 3 refers to Preset_GazeCopilot.
+4. The "sensitivity_analysis.csv" file contains the changes in the prompts resulting from +20% and −20% threshold perturbations.
+
+
+## ⚙️ Setup Instructions for GazeCopilot Scripts
+
+### Step 1: Set Up CodeGRITS
+
+Follow the instructions in the [CodeGRITS README](https://github.com/codegrits/CodeGRITS?tab=readme-ov-file#codegrits) to install and configure the tool.
+
+### Step 2: Install GitHub Copilot Plugin in IntelliJ
+
+Ensure the GitHub Copilot plugin is installed and enabled within IntelliJ IDEA.
+
+### Step 3: Install Dependencies
+
+This project requires:
+- Python 3.x  
+- AutoHotkey  
+- Windows OS (due to `.bat`, `.vbs`, and `.ahk` script compatibility). Alternatively, Mac users can achieve similar functionality using `.sh` shell scripts instead of `.bat` files, `AppleScript` or `Automator` in place of `.vbs` scripts, and tools like `Hammerspoon`, `Karabiner-Elements`, or `BetterTouchTool` as alternatives to AutoHotkey (.ahk).
+
+### Step 4: Update File Paths
+
+Adjust the paths in the following files to match your local directory structure:
+- `copy_prompt.bat`
+- `run_hidden.vbs`
+- `copilot_automation.ahk`
+
+Ensure they correctly reference:
+- `analyze_gaze.py`
+- `copilot_prompt.txt`
+
+
+### Step 5: Define a Shortcut in IntelliJ Keymap
+
+To trigger the automation, define a custom shortcut in IntelliJ:
+1. Go to `Settings` > `Keymap`
+2. Search for “External Tools” or the name of your script/tool
+3. Right-click the desired tool and choose `Add Keyboard Shortcut`
+4. Assign `Ctrl + Alt + G` as the shortcut
+5. Apply and save the changes
+
+### Step 6: Run `copilot_automation.ahk`
+
+This script generates a prompt based on gaze data and saves it to the designated file.
+
+### Step 7: Use the IntelliJ Shortcut (`Ctrl + Alt + G`)
+
+Trigger the pipeline using the shortcut, which will:
+- Silently run `analyze_gaze.py`
+- Copy the generated prompt to your clipboard
+- Trigger GitHub Copilot Inline Chat
+- Paste and enter the prompt
+- Automatically refactor the code using the corresponding gaze data in the `.xml` file
